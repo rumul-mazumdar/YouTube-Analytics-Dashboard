@@ -28,5 +28,5 @@ An end-to-end Business Intelligence project analysing **Global YouTube Statistic
 1. Clone this repository:
    ```bash
    git clone [https://github.com/rumul-mazumdar/global-youtube-statistics-powerbi.git](https://github.com/rumul-mazumdar/global-youtube-statistics-powerbi.git)
-**Author
-**Rumul Hussain Mazumdar
+## Author
+**Rumul Hussain Mazumdar**
