@@ -13,13 +13,11 @@ An end-to-end Business Intelligence project analysing **Global YouTube Statistic
 * **Category Rank Breakdown:** Entertainment (**123,525**) and Music (**90,092**) account for the largest shares of total category rank (**495,510**).
 
 ## Power BI Dashboard Previews
-
 ### 1. YouTube Analytics Overview
-![YouTube Analytics Overview](images/youtube_dashboard_overview.png)
+![YouTube Analytics Overview](YouTube_Dashboard_Preview.png)
 
 ### 2. Category Breakdown & Decomposition Tree
-![YouTube Category Breakdown](images/youtube_dashboard_deep_dive.png)
-
+![YouTube Category Breakdown](YouTube_Dashboard_Preview2.png)
 ## Project Structure
 * `data/` — Raw dataset (`global_youtube_statistics.csv`)
 * `powerbi/` — Interactive Power BI report file (`.pbix`)
